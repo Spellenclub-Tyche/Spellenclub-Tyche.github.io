@@ -1,0 +1,19 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-title">{{ site.Title }}</p>
+      <p>{{ T "tagline" }}</p>
+    </div>
+    <div>
+      <p>
+        {{ T "everyMonday" }}, {{ site.Params.startTime }}–{{ site.Params.endTime }}<br>
+        <a href="{{ site.Params.mapsURL }}" rel="noopener">{{ site.Params.venue }}</a><br>
+        {{ site.Params.street }}, {{ site.Params.city }}
+      </p>
+    </div>
+    <div>
+      <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+      <p><a href="{{ "old_site/" | relURL }}">{{ T "oldSite" }}</a></p>
+    </div>
+  </div>
+</footer>

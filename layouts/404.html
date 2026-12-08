@@ -1,0 +1,14 @@
+{{ define "hero" }}
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ T "notFoundTitle" }}</h1>
+    <p class="lead">{{ T "notFoundText" }}</p>
+  </div>
+</section>
+{{ end }}
+
+{{ define "main" }}
+<main id="main" class="wrap prose">
+  <p><a href="{{ site.Home.RelPermalink }}">{{ T "backHome" }}</a></p>
+</main>
+{{ end }}

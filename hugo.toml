@@ -1,32 +1,54 @@
 baseURL = 'https://www.spellenclubtyche.nl/'
-languageCode = 'nl'
-defaultContentLanguage = 'nederlands'
 title = 'Spellenclub Tyche'
-theme = 'ananke'
+defaultContentLanguage = 'nederlands'
+disableKinds = ['taxonomy', 'term', 'rss']
+enableRobotsTXT = true
 
-[languages]
-[languages.nederlands]
-languageName = 'Nederlands'
-languageCode = 'nl'
-title = "Spellenclub Tyche"
-weight = 1
-contentDir = "content/nl"
-[languages.nederlands.params]
-read_more_copy = "Lees meer"
-
-[languages.english]
-languageName = 'English'
-languageCode = 'en'
-title = "Tyche Board Game Club"
-weight = 2
-contentDir = "content/en"
-[languages.english.params]
-read_more_copy = "Read more"
-
-
+# Facts shown on every page. Change them here, in one place.
 [params]
-background_color_class = "bg-navy"
-cover_dimming_class = "bg-black-60"
-custom_css = ["custom.css","special.css"]
-site_logo = "images/logo01.svg"
-body_classes = "font"
+email = 'info@spellenclubtyche.nl'
+mapsURL = 'https://maps.app.goo.gl/YaJrEpGEwUQzLswk9'
+venue = 'Herman Wesselink College'
+street = 'Startbaan 3'
+city = 'Amstelveen'
+startTime = '19:00'
+endTime = '22:45'
+logo = 'images/logo.svg'
+shareImage = 'images/og.png'
+
+# The language keys ('nederlands', 'english') are also the URL prefixes,
+# so the English pages live under /english/. Keep them as they are.
+[languages]
+  [languages.nederlands]
+  label = 'Nederlands'
+  locale = 'nl'
+  title = 'Spellenclub Tyche'
+  weight = 1
+  contentDir = 'content/nl'
+
+  [[languages.nederlands.menus.main]]
+  name = 'Home'
+  pageRef = '/'
+  weight = 1
+
+  [[languages.nederlands.menus.main]]
+  name = 'Geschiedenis'
+  pageRef = '/geschiedenis'
+  weight = 2
+
+  [languages.english]
+  label = 'English'
+  locale = 'en'
+  title = 'Tyche Board Game Club'
+  weight = 2
+  contentDir = 'content/en'
+
+  [[languages.english.menus.main]]
+  name = 'Home'
+  pageRef = '/'
+  weight = 1
+
+  [[languages.english.menus.main]]
+  name = 'History'
+  pageRef = '/history'
+  weight = 2

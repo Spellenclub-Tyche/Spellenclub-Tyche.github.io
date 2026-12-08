@@ -1,0 +1,31 @@
+{{- /*
+  Optional notice at the top of the home page, set in the page's front matter:
+
+    announcement:
+      title: "Kerstvakantie"
+      text: "Op **28 december** spelen we niet."
+      until: 2026-12-29
+
+  It is left out of the build once `until` has passed, and the small script
+  below also hides it in the browser if the site was not rebuilt since then.
+*/ -}}
+{{- with .Params.announcement }}
+  {{- $until := "" }}
+  {{- with .until }}{{ $until = time . }}{{ end }}
+  {{- if or (not $until) ($until.After now) }}
+<aside class="announcement"{{ with $until }} data-until="{{ .Format "2006-01-02" }}"{{ end }}>
+  <div class="wrap announcement-inner">
+    {{- with .title }}<p class="announcement-title">{{ . }}</p>{{ end }}
+    <div class="announcement-text">{{ .text | markdownify }}</div>
+  </div>
+</aside>
+    {{- if $until }}
+<script>
+  (function () {
+    var el = document.querySelector(".announcement[data-until]");
+    if (el && new Date() > new Date(el.dataset.until + "T23:59:59")) el.hidden = true;
+  })();
+</script>
+    {{- end }}
+  {{- end }}
+{{- end }}

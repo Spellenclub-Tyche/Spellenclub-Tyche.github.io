@@ -1,0 +1,27 @@
+{{ define "hero" }}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      {{- with .Params.eyebrow }}
+      <p class="eyebrow">{{ . }}</p>
+      {{- end }}
+      <h1>{{ .Params.headline | default .Title | markdownify }}</h1>
+      {{- with .Params.lead }}
+      <p class="lead">{{ . | markdownify }}</p>
+      {{- end }}
+      <div class="actions">
+        <a class="btn btn-gold" href="mailto:{{ site.Params.email }}">{{ T "emailUs" }}</a>
+        <a class="btn btn-ghost" href="{{ site.Params.mapsURL }}" rel="noopener">{{ T "directions" }}</a>
+      </div>
+    </div>
+    {{ partial "facts.html" . }}
+  </div>
+</section>
+{{ end }}
+
+{{ define "main" }}
+{{ partial "announcement.html" . }}
+<main id="main" class="wrap prose">
+  {{ .Content }}
+</main>
+{{ end }}

@@ -1,0 +1,16 @@
+{{ define "hero" }}
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.lead }}
+    <p class="lead">{{ . | markdownify }}</p>
+    {{- end }}
+  </div>
+</section>
+{{ end }}
+
+{{ define "main" }}
+<main id="main" class="wrap prose">
+  {{ .Content }}
+</main>
+{{ end }}
