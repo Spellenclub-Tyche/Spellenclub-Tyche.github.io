@@ -1,23 +1,32 @@
 ---
 title: "History"
-featured_image: ''
-omit_header_text: true
-type: page
-menu:
-  main:
-    weight: 1
+translationKey: "history"
+description: "How Tyche Board Game Club started in Uilenstede, played at De Griffioen for twenty years and found a new home at the Herman Wesselink College."
+lead: "From an idea in Uilenstede to game night every Monday in Amstelveen."
 ---
 
-Tyche is an initiative started by Uilenstede residents who noticed that there is a lot to do in the Amsterdam / Amstelveen area for people who want more than just studying or working. There are sports clubs, entertainment venues, and places where you can take creative courses. Unfortunately, there were almost no board game clubs.
+## How it started
 
-Yes, if you played Magic or another popular game, you could often find a place. However, if you just wanted to play a game with (new) people, were looking for fellow players for Catan, wanted to try out a new game (before possibly buying it), or had made something yourself that you wanted to try out, there was nowhere to go.
+There's plenty to do around Amsterdam and Amstelveen besides studying or working: sports clubs, bars, creative courses. But at the start of this century there was hardly anywhere to just play a board game.
 
-At the beginning of this century, a couple of game enthusiasts living in Uilenstede decided to start a board game club. And Tyche was born!
+If you played Magic or another popular game, you could usually find a place. But if you wanted to play with new people, were looking for others to play Catan with, wanted to try a game before buying it, or had made something yourself that needed testing, there was nowhere to go.
 
-For the first twenty years, we played at the Griffioen Cultural Center in Uilenstede.
+So two game lovers living in Uilenstede decided to start a club of their own. That's how Tyche began.
 
-It had been known for several years that the Griffioen wanted to move to the VU campus itself and that there would unfortunately be no place for us. Then, at the beginning of 2020, Covid came into play. During the less strict lockdowns, we could play with a small group of eight to twelve people on Monday evenings in De Griffioen. Fortunately, one of us was a teacher at the HWC, and after the Covid pandemic, we were allowed to play in the teachers' lounge on Monday evenings. Most Mondays, we have twelve to sixteen board game players who come to play a game.
+## Twenty years at De Griffioen
 
-Since September 2023, there has also been a dedicated BotC (Blood on the Clocktower) game group on Monday evenings.
+For the first twenty years we played at the De Griffioen cultural centre in Uilenstede. It had been known for a few years that De Griffioen would move to the VU campus, and that there would be no room for us there.
 
-In January 2025 we completely renewed our website, which is the one you are currenly reading. [Click here to see the old website](/old_site/).
+## Covid and a new home
+
+Then, in early 2020, Covid arrived. During the less strict lockdowns a small group of eight to twelve of us could still play at De Griffioen on Monday evenings.
+
+Luckily, one of us was a teacher at the Herman Wesselink College (HWC). After the pandemic we were allowed to play in the school's teachers' lounge on Monday evenings, and we've been there ever since. Most Mondays there are twelve to sixteen of us.
+
+## Blood on the Clocktower
+
+Since September 2023 there has also been a dedicated Blood on the Clocktower group on Monday evenings.
+
+## The old website
+
+In January 2025 we rebuilt our website. We're keeping the old one as a piece of history: [see the old website](/old_site/).

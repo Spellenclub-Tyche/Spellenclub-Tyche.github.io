@@ -1,23 +1,32 @@
 ---
 title: "Geschiedenis"
-featured_image: ''
-omit_header_text: true
-type: page
-menu:
-  main:
-    weight: 1
+translationKey: "history"
+description: "Hoe Spellenclub Tyche begon op Uilenstede, twintig jaar in De Griffioen speelde en een nieuw thuis vond in het Herman Wesselink College."
+lead: "Van een idee op Uilenstede tot elke maandag spellen in Amstelveen."
 ---
 
-Tyche is een initiatief van Uilenstedebewoners die bemerkten dat er in de omgeving Amsterdam / Amstelveen veel te doen is voor mensen die meer willen dan alleen studeren of werken. Er zijn sportclubs, uitgaansgelegenheden en plaatsen waar je creatieve cursussen kunt volgen. Helaas waren er bijna geen spellenclubs.
+## Hoe het begon
 
-Ja, als je Magic of een ander populair spel speelt kon je vaak wel ergens terecht. Echter als je gewoon eens een spel wilde spelen met (nieuwe) mensen, medespelers zocht voor Catan, een nieuw spel wilde uitproberen (voor je het eventueel koopt) of zelf iets had gemaakt wat je wilde uitproberen, dan kon je nergens terecht.
+In de omgeving van Amsterdam en Amstelveen is genoeg te doen naast je studie of werk: sportclubs, kroegen, creatieve cursussen. Maar begin deze eeuw was er bijna geen plek om gewoon een bordspel te spelen.
 
-Begin deze eeuw besloten daarom een tweetal op Uilenstede woonachtige spelenthousiasten om een spellenclub op te richten. En Tyche was geboren!
+Speelde je Magic of een ander populair spel, dan kon je vaak wel ergens terecht. Maar wilde je spelen met nieuwe mensen, zocht je medespelers voor Catan, wilde je een spel uitproberen voordat je het kocht, of had je zelf iets gemaakt dat getest moest worden? Dan kon je nergens heen.
 
-De eerste twintig jaar speelden we op Cultuurcentrum Griffioen op Uilenstede.
+Twee spelliefhebbers die op Uilenstede woonden, besloten daarom zelf een spellenclub op te richten. Zo begon Tyche.
 
-Het was al een aantal jaren bekend dat de Griffioen wilde verhuizen naar de VU-campus zelf en dat er dan voor ons helaas geen plaast meer was. Toen kwam begin 2020 Covid om de hoek kijken. Gedurende de minder strenge lock-downs konden we met een klein groepje van acht tot twaalf personen op de maandagavonden spelen in De Griffioen. Gelukkig was een van ons leraar op het HWC en mochten we daar na de Covid pandemie op de maandagavonden komen spelen in de lerarenkamer. De meeste maandagen zijn we met twaalf tot zestien bordspelspelers die gezellig een spelletje komen spelen.
+## Twintig jaar De Griffioen
 
-Sinds september 2023 is er ook een fanatieke BotC (Blood on the Clocktower) spelgroep op de maandagavonden.
+De eerste twintig jaar speelden we in Cultuurcentrum De Griffioen op Uilenstede. Al een paar jaar was bekend dat De Griffioen naar de VU-campus zou verhuizen, en dat er daar geen plek meer voor ons zou zijn.
 
-In januari 2025 hebben we onze website, die u nu leest, volledig vernieuwd. [Klik hier om de oude website te bekijken](/old_site/).
+## Corona en een nieuw thuis
+
+Begin 2020 kwam corona. Tijdens de minder strenge lockdowns konden we op maandagavond met een kleine groep van acht tot twaalf mensen nog in De Griffioen spelen.
+
+Gelukkig was een van ons leraar op het Herman Wesselink College (HWC). Na de pandemie mochten we daar op maandagavond in de lerarenkamer komen spelen, en daar zitten we nog steeds. De meeste maandagen zijn we met twaalf tot zestien spelers.
+
+## Blood on the Clocktower
+
+Sinds september 2023 is er op maandagavond ook een fanatieke groep die Blood on the Clocktower speelt.
+
+## De oude website
+
+In januari 2025 hebben we onze website vernieuwd. De oude website bewaren we als stukje geschiedenis: [bekijk de oude website](/old_site/).

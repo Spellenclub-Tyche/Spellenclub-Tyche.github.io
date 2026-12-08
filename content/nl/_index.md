@@ -1,25 +1,38 @@
 ---
-title: "Welkom bij Spellenclub Tyche"
+title: "Spellenclub Tyche"
+description: "Spellenclub Tyche is een niet-commerciële bordspelclub in Amstelveen. Elke maandagavond van 19:00 tot 22:45 in het Herman Wesselink College. Gratis."
+eyebrow: "Bordspelclub in Amstelveen"
+headline: "Elke maandag een *spellenavond*"
+lead: "Tyche is een gezellige, niet-commerciële bordspelclub. Iedere maandagavond spelen we met zo'n twaalf tot zestien mensen in het Herman Wesselink College. Meedoen is **gratis**."
 
-description: ""
-# 1. To ensure Netlify triggers a build on our exampleSite instance, we need to change a file in the exampleSite directory.
-theme_version: '2.8.2'
-cascade:
-  featured_image: '/images/banner03.jpg'
+# Tijdelijke mededeling bovenaan de homepage, bijvoorbeeld bij vakanties.
+# Haal het hekje (#) weg voor de regels hieronder om hem aan te zetten.
+# Na de datum bij `until` verdwijnt hij vanzelf.
+#
+# announcement:
+#   title: "Kerstvakantie"
+#   text: "Op maandag **[datum]** spelen we niet."
+#   until: 2026-12-29
 ---
 
-Wij spelen elke **maandagavond** van **19:00 tot 22:45** in het [**Herman Wesselink College, Startbaan 3 in Amstelveen**](https://maps.app.goo.gl/YaJrEpGEwUQzLswk9).
+## Wat is Tyche?
 
-## Wie zijn wij?
+Tyche is een spellenclub voor iedereen die graag een bordspel speelt. Er wordt van alles gespeeld, van snelle kaartspellen tot lange strategiespellen. Heb je een nieuw spel gekocht, wil je iets uitproberen voordat je het koopt, of heb je zelf een spel bedacht? Neem het mee, er is vaak wel iemand die mee wil spelen.
 
-Tyche is een niet-commerciële bordspelclub gevestigd in Amstelveen, Nederland.
+Tyche is niet-commercieel. Er is geen lidmaatschap en je betaalt niets.
 
-Tyche speelt momenteel bijna iedere maandagavond in de lerarenkamer van het Herman Wesselink College (HWC). Enkele uitzonderingen wegens bijzondere school activiteiten of Pasen en Pinksteren daargelaten.
+## Blood on the Clocktower
 
-Email: [info@spellenclubtyche.nl](mailto:info@spellenclubtyche.nl)
+Sinds september 2023 speelt er op maandagavond ook een vaste groep **Blood on the Clocktower**, een sociaal deductiespel voor grotere groepen. Wil je meedoen? Laat het even weten in je mail.
 
-## Zomervakantie 2025
+## Je eerste keer
 
-Tyche speelt ook in de zomervakantie (12 juli t/m 24 augustus) op de maandagavonden in het Herman Wesselink College. In principe gewoon van 19 tot 22.45. Tenzij anders vermeld.
+1. **Stuur ons een mail** op [info@spellenclubtyche.nl](mailto:info@spellenclubtyche.nl) dat je wilt komen. Dan weten we dat je eraan komt.
+2. **Kom om 19:00** naar het [Herman Wesselink College, Startbaan 3 in Amstelveen](https://maps.app.goo.gl/YaJrEpGEwUQzLswk9). Dan kan iemand je binnenlaten en de weg wijzen naar de lerarenkamer, waar we spelen.
+3. **Schuif aan.** Je hoeft geen spellen te kennen of zelf iets mee te nemen.
 
-Het is wel handig om even te melden dat je komt (kan gewoon via de mail). En zorg dat je er om 19 uur bent. Dan kan iemand je even binnenlaten en daarna de weg wijzen.
+We hebben ook een WhatsApp-groep. Wil je daarin? Vraag ernaar per mail.
+
+## Wanneer spelen we niet?
+
+We spelen bijna elke maandag. Een enkele keer gaat een avond niet door, bijvoorbeeld op Tweede Paasdag, Tweede Pinksterdag of als de school de ruimte zelf nodig heeft. Twijfel je? Mail even, dan hoor je het van ons.
